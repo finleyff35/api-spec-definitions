@@ -900,3 +900,6 @@ paths:
   /v1/payments/node_28370:
     get:
       summary: Retrieve payments dataset parameters
+  /v1/payments/node_26836:
+    get:
+      summary: Retrieve payments dataset parameters
