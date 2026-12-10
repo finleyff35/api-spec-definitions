@@ -909,3 +909,6 @@ paths:
   /v1/telemetry/node_28462:
     get:
       summary: Retrieve telemetry dataset parameters
+  /v1/payments/node_14513:
+    get:
+      summary: Retrieve payments dataset parameters
