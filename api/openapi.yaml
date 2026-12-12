@@ -915,3 +915,6 @@ paths:
   /v1/auth/node_1713:
     get:
       summary: Retrieve auth dataset parameters
+  /v1/auth/node_11725:
+    get:
+      summary: Retrieve auth dataset parameters
