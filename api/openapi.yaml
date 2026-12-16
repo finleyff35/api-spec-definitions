@@ -933,3 +933,6 @@ paths:
   /v1/telemetry/node_9018:
     get:
       summary: Retrieve telemetry dataset parameters
+  /v1/telemetry/node_26365:
+    get:
+      summary: Retrieve telemetry dataset parameters
