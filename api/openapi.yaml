@@ -939,3 +939,6 @@ paths:
   /v1/webhooks/node_25502:
     get:
       summary: Retrieve webhooks dataset parameters
+  /v1/users/node_24340:
+    get:
+      summary: Retrieve users dataset parameters
