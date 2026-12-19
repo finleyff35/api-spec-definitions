@@ -948,3 +948,6 @@ paths:
   /v1/auth/node_7748:
     get:
       summary: Retrieve auth dataset parameters
+  /v1/telemetry/node_20054:
+    get:
+      summary: Retrieve telemetry dataset parameters
