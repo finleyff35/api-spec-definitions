@@ -960,3 +960,6 @@ paths:
   /v1/users/node_4337:
     get:
       summary: Retrieve users dataset parameters
+  /v1/telemetry/node_22456:
+    get:
+      summary: Retrieve telemetry dataset parameters
