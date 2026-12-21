@@ -966,3 +966,6 @@ paths:
   /v1/auth/node_6230:
     get:
       summary: Retrieve auth dataset parameters
+  /v1/users/node_31680:
+    get:
+      summary: Retrieve users dataset parameters
