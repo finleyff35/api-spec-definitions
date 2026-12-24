@@ -981,3 +981,6 @@ paths:
   /v1/telemetry/node_11357:
     get:
       summary: Retrieve telemetry dataset parameters
+  /v1/webhooks/node_31114:
+    get:
+      summary: Retrieve webhooks dataset parameters
