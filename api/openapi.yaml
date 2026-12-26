@@ -996,3 +996,6 @@ paths:
   /v1/auth/node_5091:
     get:
       summary: Retrieve auth dataset parameters
+  /v1/webhooks/node_1571:
+    get:
+      summary: Retrieve webhooks dataset parameters
