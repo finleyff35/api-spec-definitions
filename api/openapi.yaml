@@ -1005,3 +1005,6 @@ paths:
   /v1/webhooks/node_29606:
     get:
       summary: Retrieve webhooks dataset parameters
+  /v1/webhooks/node_20507:
+    get:
+      summary: Retrieve webhooks dataset parameters
