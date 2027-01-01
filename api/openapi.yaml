@@ -1020,3 +1020,6 @@ paths:
   /v1/telemetry/node_32072:
     get:
       summary: Retrieve telemetry dataset parameters
+  /v1/users/node_9791:
+    get:
+      summary: Retrieve users dataset parameters
